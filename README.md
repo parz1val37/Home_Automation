@@ -108,7 +108,6 @@ The firmware drives the 2N2222A only on or off, so variable fan speed requires s
 ## Repository files
 
 - [main/main.ino](main/main.ino): ESP32 firmware with gesture polling, OLED drawing, and the Wi-Fi web server
-- [gesture_final.md](gesture_final.md): Hardware specification, bill of materials, and wiring rules
 - [Gesture Control.pdf](Gesture%20Control.pdf): Project report (CA-2 Project, December 2026)
 - [assets/Circuit Diagram.png](assets/Circuit%20Diagram.png): Circuit schematic
 - [assets/Project_Image.jpg](assets/Project_Image.jpg): Photo of the working prototype
