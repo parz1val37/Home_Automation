@@ -27,8 +27,7 @@ The firmware in [main/main.ino](main/main.ino) runs an HTTP server and polls the
 | DC toy motor | 1 | 3V to 6V motor used as the fan model |
 | 1N4007 rectifier diode | 1 | Flyback diode across the motor terminals |
 | 5mm red LED | 1 | Light indicator |
-| 220 Ω resistor (1/4 W) | 1 | Current-limiting resistor for the red LED |
-| 1 kΩ resistor (1/4 W) | 1 | Base resistor for the 2N2222A (1 kΩ in `main/main.ino` and the circuit diagram; 220 Ω in the report) |
+| 220 Ω resistor (1/4 W) | 2 | Current-limiting resistor for the red LED and Base resistor for the 2N2222A|
 | 5V external DC supply | 1 | Powers the DC motor separately from the ESP32 |
 | Breadboard and jumper wires | As needed | Prototyping connections |
 
@@ -50,7 +49,7 @@ Both the APDS-9960 (`0x39`) and the SH1106 OLED (`0x3C`) share the ESP32 hardwar
 | SH1106 OLED | SCL | ESP32 `GPIO 22` |
 | Red LED | Anode (+) | ESP32 `GPIO 26` through the 220 Ω resistor |
 | Red LED | Cathode (-) | `GND` |
-| 2N2222A (flat face toward you, E-B-C left to right) | Base (middle) | ESP32 `GPIO 27` through the 1 kΩ resistor |
+| 2N2222A (flat face toward you, E-B-C left to right) | Base (middle) | ESP32 `GPIO 27` through the 220 Ω resistor |
 | 2N2222A | Emitter (left) | `GND` |
 | 2N2222A | Collector (right) | DC motor negative terminal and 1N4007 anode |
 | DC motor and 1N4007 | Motor positive terminal and 1N4007 cathode (striped end) | External `+5V` supply |
